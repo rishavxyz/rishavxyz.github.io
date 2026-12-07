@@ -1,0 +1,8 @@
+{
+  "title": "I built a Lambda Calculus interpreter",
+  "excerpt": "This post walks through how I designed and built it: how Lambda Calculus is tokenized, why its grammar is parsed the way it is, how normal-order evaluation works, and how monadic composition keeps the codebase small and safe.",
+  "draft": false,
+  "at": "2026-12-07T12:33:40.886Z",
+  "category": "theory",
+  "slug": "i-built-a-lambda-calculus-interpreter"
+}
